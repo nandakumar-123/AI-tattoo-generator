@@ -17,10 +17,10 @@ const GeneratePage = () => {
       const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
         method: "POST",
         headers: {
-          Authorization: `Bearer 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`,
+          Authorization: `Bearer ${import.meta.env.GEMENAI_OPENROUTER_API_KEY}`,
           "HTTP-Referer": "http://localhost:5173/",
           "X-Title": "AI Tattoo Generator",
-          "Content-Type": "application/json",
+          "Content-Type": "application/json"
         },
         body: JSON.stringify({
           model: "google/gemini-2.5-flash-image-preview",
